@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "python *",
+      "pip install *",
+      "git diff"
+    ],
+    "deny": [
+      "cat .env",
+      "access secrets"
+    ]
+  },
+  "behavior": {
+    "explain_before_code": true,
+    "strict_data_validation": true
+  }
+}

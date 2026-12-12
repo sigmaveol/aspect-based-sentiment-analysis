@@ -1,0 +1,80 @@
+DUPLICATE TEXTS REPORT
+============================================================
+
+TRAIN SET
+----------------------------------------
+Total duplicate texts: 4
+
+Text: dùng điện thoại oppo f7 quay sắc nét màu sắc trung thực. đáng lý ra điện thoại mới ra mắt se quay đẹp. nhưng hình ảnh chụp kể cả quay phim đều thua xa . màu cứ ám đen đỏ rất kỳ. rất thấy vọng thua cả dt oppo f7.
+Occurrences: 2
+  - Index 397: 3 aspects
+    * (0,55) 'dùng điện thoại oppo f7 quay sắc nét màu sắc trung thực' → camera:positive
+    * (109,176) 'hình ảnh chụp kể cả quay phim đều thua xa . màu cứ ám đen đỏ rất kỳ' → camera:negative
+    * (178,210) 'rất thấy vọng thua cả dt oppo f7' → general:negative
+  - Index 1531: 2 aspects
+    * (178,210) 'rất thấy vọng thua cả dt oppo f7' → general:negative
+    * (16,176) 'oppo f7 quay sắc nét màu sắc trung thực. đáng lý ra điện thoại mới ra mắt se quay đẹp. nhưng hình ảnh chụp kể cả quay phim đều thua xa . màu cứ ám đen đỏ rất kỳ' → camera:negative
+
+----------------------------------------
+Text: sản phẩm tốt với tầm giá , màu sắc đẹp , pin khủng , máy chạy mượt , cầm pin tốt rất đáng để mua !!!
+Occurrences: 2
+  - Index 766: 6 aspects
+    * (0,24) 'sản phẩm tốt với tầm giá' → general:positive
+    * (27,38) 'màu sắc đẹp' → screen:positive
+    * (41,50) 'pin khủng' → battery:positive
+    * (53,66) 'máy chạy mượt' → performance:positive
+    * (69,80) 'cầm pin tốt' → battery:positive
+    * (81,96) 'rất đáng để mua' → general:positive
+  - Index 6670: 6 aspects
+    * (0,24) 'sản phẩm tốt với tầm giá' → general:positive
+    * (27,38) 'màu sắc đẹp' → design:positive
+    * (41,50) 'pin khủng' → battery:positive
+    * (53,66) 'máy chạy mượt' → performance:positive
+    * (69,80) 'cầm pin tốt' → battery:positive
+    * (81,96) 'rất đáng để mua' → general:positive
+
+----------------------------------------
+Text: máy pin trâu sai rất tốt sóng điện thoại và wifi rất khỏe không có hiệu tượng giực làng gì camera tạm được vân tay rất nhạy . giá thành lại rẻ mới người nên mua và cảm nhận
+Occurrences: 2
+  - Index 2181: 7 aspects
+    * (0,12) 'máy pin trâu' → battery:positive
+    * (13,24) 'sai rất tốt' → general:positive
+    * (25,57) 'sóng điện thoại và wifi rất khỏe' → features:positive
+    * (58,90) 'không có hiệu tượng giực làng gì' → performance:neutral
+    * (91,106) 'camera tạm được' → camera:neutral
+    * (107,123) 'vân tay rất nhạy' → features:positive
+    * (126,142) 'giá thành lại rẻ' → price:positive
+  - Index 4992: 5 aspects
+    * (25,90) 'sóng điện thoại và wifi rất khỏe không có hiệu tượng giực làng gì' → features:positive
+    * (91,106) 'camera tạm được' → camera:neutral
+    * (107,123) 'vân tay rất nhạy' → features:positive
+    * (126,142) 'giá thành lại rẻ' → price:positive
+    * (0,24) 'máy pin trâu sai rất tốt' → battery:positive
+
+----------------------------------------
+Text: pin 4000ma nhanh het pin lắm ngày sạc hai 3 lần nếu dung nhiều camera đẹp lắm lúc đơ cảm ứng không nhận đợi một lúc được
+Occurrences: 2
+  - Index 3885: 3 aspects
+    * (0,62) 'pin 4000ma nhanh het pin lắm ngày sạc hai 3 lần nếu dung nhiều' → battery:negative
+    * (63,77) 'camera đẹp lắm' → camera:positive
+    * (77,120) ' lúc đơ cảm ứng không nhận đợi một lúc được' → performance:negative
+  - Index 7427: 3 aspects
+    * (0,62) 'pin 4000ma nhanh het pin lắm ngày sạc hai 3 lần nếu dung nhiều' → battery:negative
+    * (62,77) ' camera đẹp lắm' → camera:positive
+    * (77,120) ' lúc đơ cảm ứng không nhận đợi một lúc được' → features:negative
+
+----------------------------------------
+
+
+DEV SET
+----------------------------------------
+Total duplicate texts: 0
+
+
+
+TEST SET
+----------------------------------------
+Total duplicate texts: 0
+
+
+

@@ -1,0 +1,18 @@
+============================================================
+STEP 1.5 — SPAN VALIDITY CHECK
+============================================================
+
+[TRAIN]  Total aspects: 24771
+  VALID          : 24771  (100.00%)
+  Range error    :     0  (start>=end or end>len)
+  Empty span     :     0  (whitespace only)
+
+[DEV]  Total aspects: 3582
+  VALID          :  3582  (100.00%)
+  Range error    :     0  (start>=end or end>len)
+  Empty span     :     0  (whitespace only)
+
+[TEST]  Total aspects: 7043
+  VALID          :  7043  (100.00%)
+  Range error    :     0  (start>=end or end>len)
+  Empty span     :     0  (whitespace only)
